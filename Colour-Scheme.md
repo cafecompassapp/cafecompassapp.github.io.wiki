@@ -11,27 +11,32 @@ The higher the number, the darker the colour.
 Main - 500
 
     #FFC107
+    rgb(255, 193, 7)
 
 Lighter - 300
 
     #FFD54F
+    rgb(255, 213, 79)
 
 Darker - 700
 
     #FFA000
+    rgb(255, 160, 0)
 
 ##Accent Colours
 
 Main - 200
 
     #448AFF
+    rgb(68, 138, 255)
 
 Fallback Light - 100
 
     #82B1FF
+    rgb(130, 177, 255)
 
 Fallback Dark - 400
 
     #2979FF
-
+    rgb(41, 121, 255)
     
