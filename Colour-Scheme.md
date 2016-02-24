@@ -2,6 +2,10 @@ This is the colour scheme for Cafe Compass.
 
 ![Colour scheme - with all colours except dark accent fallback](http://i.imgur.com/nB2M0Ip.png)
 
+All colours are based off Google's [Material Design](https://www.google.com/design/spec/style/color.html#color-color-palette).
+
+The higher the number, the darker the colour.
+
 ##Primary Colours
 
 Main - 500
@@ -22,11 +26,11 @@ Main - 200
 
     #448AFF
 
-Fallback - 100
+Fallback Light - 100
 
     #82B1FF
 
-Fallback - 400
+Fallback Dark - 400
 
     #2979FF
 
